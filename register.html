@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ฟอร์มสมัครชมรมคนรักร้านกาแฟ งานในวิชา CP151 Web Programming">
+  <title>สมัครชมรมคนรักร้านกาแฟ</title>
+</head>
+<body>
+  <header>
+    <h1>สมัครชมรมคนรักร้านกาแฟ</h1>
+    <p>ชมรมสมมติสำหรับฝึกทำฟอร์ม กรุณากรอกข้อมูลสมมติเท่านั้น</p>
+  </header>
+
+  <nav aria-label="เมนูหลัก">
+    <ul>
+      <li><a href="index.html">หน้าแรก</a></li>
+      <li><a href="register.html">ลงทะเบียน</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <p>ช่องที่มีคำว่า (จำเป็น) ต้องกรอกก่อนส่ง</p>
+
+    <form action="register.html" method="get">
+      <fieldset>
+        <legend>ข้อมูลผู้สมัคร</legend>
+        <p>
+          <label for="nickname">ชื่อเล่น (จำเป็น)</label><br>
+          <input id="nickname" name="nickname" type="text" required minlength="2" maxlength="30">
+        </p>
+        <p>
+          <label for="email">อีเมล (จำเป็น)</label><br>
+          <input id="email" name="email" type="email" required placeholder="mali@example.com">
+        </p>
+        <p>
+          <label for="year">ชั้นปี (จำเป็น)</label><br>
+          <input id="year" name="year" type="number" required min="1" max="4">
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>วันที่สะดวก (จำเป็น)</legend>
+        <p>
+          <input id="sat" name="day" type="radio" value="sat" required>
+          <label for="sat">เสาร์</label>
+        </p>
+        <p>
+          <input id="sun" name="day" type="radio" value="sun">
+          <label for="sun">อาทิตย์</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>กิจกรรมที่สนใจ (เลือกได้หลายข้อ)</legend>
+        <p>
+          <input id="act-visit" name="activity" type="checkbox" value="visit">
+          <label for="act-visit">ตระเวนร้านกาแฟ</label>
+        </p>
+        <p>
+          <input id="act-brew" name="activity" type="checkbox" value="brew">
+          <label for="act-brew">ฝึกชงกาแฟ</label>
+        </p>
+        <p>
+          <input id="act-review" name="activity" type="checkbox" value="review">
+          <label for="act-review">เขียนรีวิวร้าน</label>
+        </p>
+      </fieldset>
+
+      <fieldset>
+        <legend>ข้อมูลเพิ่มเติม</legend>
+        <p>
+          <label for="drink">เครื่องดื่มที่ชอบ (จำเป็น)</label><br>
+          <select id="drink" name="drink" required>
+            <option value="">เลือก 1 รายการ</option>
+            <option value="latte">ลาเต้</option>
+            <option value="americano">อเมริกาโน่</option>
+            <option value="cocoa">โกโก้</option>
+            <option value="tea">ชา</option>
+          </select>
+        </p>
+        <p>
+          <label for="reason">เหตุผลที่อยากสมัคร</label><br>
+          <textarea id="reason" name="reason" rows="4" cols="40" maxlength="200"></textarea>
+        </p>
+      </fieldset>
+
+      <p>
+        <button type="submit">สมัคร</button>
+        <button type="reset">ล้างข้อมูล</button>
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>งานในวิชา CP151 Web Programming ข้อมูลในหน้านี้เป็นข้อมูลสมมติ</p>
+  </footer>
+</body>
+</html>
